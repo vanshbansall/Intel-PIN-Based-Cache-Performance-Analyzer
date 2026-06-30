@@ -1,0 +1,6 @@
+Function,L1MissRate,L2MissRate,SpatialLocality,TemporalLocality,BestPolicy
+matrixMultiply,0.491589,7.38207,78.555,78.5719,Random
+matrixTranspose,3.0595,8.81104,38.2939,87.2354,Random
+sequentialTraversal,0.156257,100,67.5,87.5,LRU
+Node::Node,5.55578,100,5.55556,94.4442,LRU
+linkedListTraversal,6.25008,100,18.7499,93.7498,LRU

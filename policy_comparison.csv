@@ -1,0 +1,6 @@
+Function,LRU,ApproxLRU,FIFO,Random
+matrixMultiply,0.491589,0.491589,0.427968,0.414689
+matrixTranspose,3.0595,3.0595,3.07705,2.94149
+sequentialTraversal,0.156257,0.156257,0.156867,0.156962
+Node::Node,5.55578,5.55578,5.56656,5.56933
+linkedListTraversal,6.25008,6.25008,6.26233,6.26683
